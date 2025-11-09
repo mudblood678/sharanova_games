@@ -1,0 +1,3 @@
+
+[project.scripts]
+vd-main = "games_project_sharanova.VD_games.scripts.VD_main:main"

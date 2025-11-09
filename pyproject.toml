@@ -1,0 +1,16 @@
+[project]
+name = "sharanova-games"
+version = "0.1.0"
+description = "Sharanova Games Project"
+authors = [
+    { name = "Student Name", email = "student@example.com" }
+]
+dependencies = []
+requires-python = ">=3.8"
+
+[project.scripts]
+VD-games = "sharanova_games.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
